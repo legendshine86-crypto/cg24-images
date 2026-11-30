@@ -46,7 +46,7 @@ boards = {}
 boards['Pass1Cover'] = ('청년문화예술패스 표지', '게시물 2 · 청년문화예술패스 1 표지', f'''{WRAP}
 <div style="display: flex; justify-content: space-between; align-items: center">
 <div style="border: 4px solid #1B64DA; color: #1B64DA; border-radius: 999px; padding: 14px 32px; font-size: 34px; font-weight: 700">사용 마감 임박</div>
-<div style="background: #16202E; color: #FFFFFF; border-radius: 24px; padding: 14px 36px; font-size: 46px; font-weight: 900">D-23</div>
+<div style="background: #16202E; color: #FFFFFF; border-radius: 24px; padding: 14px 36px; font-size: 46px; font-weight: 900">D-30</div>
 </div>
 <div style="margin-top: 60px; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
 <div style="background: #1B64DA; color: #FFFFFF; border-radius: 999px; padding: 12px 32px; font-size: 36px; font-weight: 700">청년문화예술패스</div>
