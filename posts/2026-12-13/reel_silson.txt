@@ -1,0 +1,13 @@
+file '/home/claude/cg24-images/posts/2026-12-13/ReelSilson_f00.png'
+duration 1.2
+file '/home/claude/cg24-images/posts/2026-12-13/ReelSilson_f01.png'
+duration 0.7
+file '/home/claude/cg24-images/posts/2026-12-13/ReelSilson_f02.png'
+duration 0.7
+file '/home/claude/cg24-images/posts/2026-12-13/ReelSilson_f03.png'
+duration 0.7
+file '/home/claude/cg24-images/posts/2026-12-13/ReelSilson_f04.png'
+duration 3.3
+file '/home/claude/cg24-images/posts/2026-12-13/ReelSilson_f99.png'
+duration 1.6
+file '/home/claude/cg24-images/posts/2026-12-13/ReelSilson_f99.png'
